@@ -1961,7 +1961,7 @@
       var fromUrl = new URLSearchParams(location.search).get('반') || new URLSearchParams(location.search).get('class');
       var last = null;
       try { last = localStorage.getItem('think-last-class'); } catch (e) { /* 무시 */ }
-      var pick = [fromUrl, S.user && S.user.classId, last].filter(function (c) { return c && list.indexOf(c) >= 0; })[0] || list[0];
+      var pick = [fromUrl, S.user && S.user.classId, '3반', last].filter(function (c) { return c && list.indexOf(c) >= 0; })[0] || list[0];
       if (S.user && S.user.classId !== pick) S.user = null;
       S.classId = pick;
       return connectNow();
